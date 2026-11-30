@@ -1,0 +1,7 @@
+{"label":"FRAMEWORK · FAILURE FIRST","slides":[
+{"type":"split","title":"Start with how it must not fail.","sub":"Three steps I run before a feature goes to build. Most teams skip step two."},
+{"type":"list","bg":"white","title":"Failure first","items":["Name the one failure users or regulators will not forgive.","Build the check into the flow, not into a policy.","Keep everything around it cheap to change and test."],"punch":"Rigid where it matters. Loose everywhere else."},
+{"type":"number","bg":"yellow","number":"-40%","caption":"returns at a premium sportscar shop","lesson":"Fit was checked before purchase, not after."},
+{"type":"versus","bg":"black","title":"Policy versus product","left":"Policy","right":"Product","before":"Customers guess whether a part fits their car.","after":"Search and filters only show parts that fit.","punch":"A check users never see beats a warning."},
+{"type":"cta","kicker":"THE LESSON","title":"Decide what cannot fail. Move fast everywhere else.","sub":"In banking, health and energy, that list is short and not negotiable.","sign":"I design products that cannot afford to fail.","cue":"Follow for more"}
+]}
