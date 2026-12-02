@@ -24,3 +24,4 @@ Datum | Cluster | Thema | Format | Layout-Typen | Hook
 2026-11-25 | Auszeit-Suchende | Zehn Minuten draußen als fester Termin | Einzelbild | split | Alles hat einen Termin. Nur du nicht.
 2026-11-27 | Tough Professionals | Zwei Minuten am Auto vor dem Dienst | Carousel (6) | split, text, list, versus, text, cta | Motor aus. Dienst gleich an.
 2026-11-30 | B2B/BGM | Pausen im Jahresendspurt | Carousel (6) | split, text, versus, list, quote, cta | Vier Wochen. Zwölf Wochen Arbeit.
+2026-12-03 | High Performer | Erreichbar für alle, nur nicht für dich | Einzelbild | hook | Allen antwortest du sofort. Dir nicht.
