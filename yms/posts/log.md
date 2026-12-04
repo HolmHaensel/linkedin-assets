@@ -25,3 +25,4 @@ Datum | Cluster | Thema | Format | Layout-Typen | Hook
 2026-11-27 | Tough Professionals | Zwei Minuten am Auto vor dem Dienst | Carousel (6) | split, text, list, versus, text, cta | Motor aus. Dienst gleich an.
 2026-11-30 | B2B/BGM | Pausen im Jahresendspurt | Carousel (6) | split, text, versus, list, quote, cta | Vier Wochen. Zwölf Wochen Arbeit.
 2026-12-03 | High Performer | Erreichbar für alle, nur nicht für dich | Einzelbild | hook | Allen antwortest du sofort. Dir nicht.
+2026-12-05 | Bildungsanbieter | Bewegte Pause im Seminar nach dem Mittag | Carousel (7) | split, text, text, list, split, text, cta | Block drei. Nach dem Mittag.
