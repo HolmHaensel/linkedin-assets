@@ -1,0 +1,8 @@
+{"label":"CASE 01 · RETURNS",
+ "slides":[
+  {"type":"hook","bg":"yellow","title":"I fixed the same problem twice.","sub":"Two shops. Same returns. Same root cause. Same fix."},
+  {"type":"text","bg":"white","kicker":"The pattern","title":"Why did customers send parts back?","paras":["Not because the parts were bad. They were made for a different car than the one in the driveway.","The shop sold the part. Nobody asked which car it was for."]},
+  {"type":"versus","title":"Where the fit check lived","before":"Customer guesses the fit. Doubt shows up after delivery.","after":"Car Selector in search and filters. 100% compatible before purchase.","punch":"Answer the question before the cart."},
+  {"type":"list","bg":"white","title":"Same pattern elsewhere","items":["Banking: check suitability before the signature, not after the complaint.","Health: confirm eligibility before the appointment, not at the claim.","Energy: check roof, meter and tariff before the offer."],"punch":"The check belongs before the commitment."},
+  {"type":"stat","number":"-40%","caption":"fewer returns","lesson":"First at a car parts shop, then at a premium sportscar brand.","sign":"I design products that cannot afford to fail.","cue":"Follow for more"}
+ ]}
