@@ -1,0 +1,9 @@
+{"label":"SCHLUSSPUNKT","slides":[
+{"type":"hook","title":"Feierabend. Der Kopf arbeitet weiter.","sub":"Du sitzt beim Abendessen und schreibst innerlich noch die Mail von vorhin."},
+{"type":"split","title":"Der Körper ist schon zu Hause.","sub":"Die Gedanken sortieren noch Meetings, offene Punkte und die Liste für morgen."},
+{"type":"html","html":"<div style=\"display:flex;flex-direction:column;gap:44px\"><div class=\"lab\" style=\"color:var(--t)\">Die eine Idee</div><div class=\"h1\" style=\"font-size:92px;color:var(--k)\">Ein Ende braucht ein Zeichen.</div><div class=\"acc\"></div><div class=\"p\" style=\"color:var(--k)\">Den Anfang deines Tages setzt der Wecker. Das Ende setzt dir keiner. Also setzt du es selbst.</div></div>"},
+{"type":"versus","title":"Zwei Arten, Schluss zu machen","left":"Ohne Zeichen","right":"Mit Zeichen","before":"Laptop zu, Handy mit aufs Sofa, nebenbei weiterlesen.","after":"Laptop zu, drei Atemzüge, ein klarer Satz: Für heute fertig.","punch":"Ein Signal statt Grauzone."},
+{"type":"list","title":"Schlusspunkt in drei Minuten","items":["Schreib die drei offenen Punkte für morgen auf einen Zettel.","Steh auf und roll die Schultern fünfmal langsam nach hinten.","Atme dreimal länger aus als ein. Dann: Für heute fertig."],"punch":"Zettel liegt. Tag ist rund."},
+{"type":"quote","text":"Fertig wird die Liste nie. Dein Tag schon.","by":"Holm Hänsel"},
+{"type":"cta","kicker":"Speichern & teilen","title":"Wann ist dein Tag heute zu Ende?","sub":"Speicher dir den Schlusspunkt und schick ihn an jemanden, der abends noch Mails liest."}
+]}

@@ -26,3 +26,4 @@ Datum | Cluster | Thema | Format | Layout-Typen | Hook
 2026-11-30 | B2B/BGM | Pausen im Jahresendspurt | Carousel (6) | split, text, versus, list, quote, cta | Vier Wochen. Zwölf Wochen Arbeit.
 2026-12-03 | High Performer | Erreichbar für alle, nur nicht für dich | Einzelbild | hook | Allen antwortest du sofort. Dir nicht.
 2026-12-05 | Bildungsanbieter | Bewegte Pause im Seminar nach dem Mittag | Carousel (7) | split, text, text, list, split, text, cta | Block drei. Nach dem Mittag.
+2026-12-07 | High Performer | Schlusspunkt nach Feierabend | Carousel (7) | hook, split, html, versus, list, quote, cta | Feierabend. Der Kopf arbeitet weiter.
