@@ -28,3 +28,4 @@ Datum | Cluster | Thema | Format | Layout-Typen | Hook
 2026-12-05 | Bildungsanbieter | Bewegte Pause im Seminar nach dem Mittag | Carousel (7) | split, text, text, list, split, text, cta | Block drei. Nach dem Mittag.
 2026-12-07 | High Performer | Schlusspunkt nach Feierabend | Carousel (7) | hook, split, html, versus, list, quote, cta | Feierabend. Der Kopf arbeitet weiter.
 2026-12-09 | Tough Professionals | Dank an alle im Feiertagsdienst | Einzelbild | html (Teal-Block, Akzentstrich) | Andere haben frei. Du hast Dienst.
+2026-12-11 | Auszeit-Suchende | Samstagmorgen erst Himmel statt Handy, 3 Übungen am Fenster, Lappland-CTA | Carousel (7) | split, text, list, versus, text, split, cta | Samstag, 8 Uhr. Erst Handy oder Himmel?
