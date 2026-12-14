@@ -1,0 +1,56 @@
+{
+"label": "GEWOHNHEIT STATT EVENT",
+"slides": [
+{
+"type": "hook",
+"title": "Ein Gesundheitstag. Elf Monate Alltag.",
+"sub": "Warum Gesundheit im Team kein Termin im Jahr ist, sondern Routine."
+},
+{
+"type": "split",
+"title": "Einmal im Jahr: Obstkorb, Vortrag, Massage.",
+"sub": "Alle finden es nett. Am Montag danach ist alles wie vorher.",
+"bg": "teal"
+},
+{
+"type": "text",
+"kicker": "Die Kernidee",
+"title": "Gewohnheit schlägt Aktion.",
+"paras": [
+"Ein Event setzt einen Impuls. Was im Alltag hängen bleibt, entscheidet die Wiederholung.",
+"Kurz, regelmäßig und fest im Kalender: Das ist die Pause, die im Team wirklich stattfindet."
+]
+},
+{
+"type": "versus",
+"title": "Aktionstag oder Routine?",
+"left": "Aktionstag",
+"right": "Routine",
+"before": "Einmal im Jahr, viel Aufwand, danach wieder Funkstille.",
+"after": "Jede Woche kurz, wenig Aufwand, wird Teil der Kultur.",
+"punch": "Kultur entsteht im Alltag."
+},
+{
+"type": "list",
+"title": "So startet Routine",
+"items": [
+"Fester Slot: gleicher Tag, gleiche Uhrzeit, kurz genug für jeden Kalender.",
+"Freiwillig und ohne Leistungsdruck: mitmachen im Büro-Outfit.",
+"Führung macht mit: Wer oben Pause macht, gibt allen die Erlaubnis."
+],
+"punch": "Klein anfangen. Dranbleiben."
+},
+{
+"type": "quote",
+"text": "Gesundheit im Team ist kein Event. Sie ist eine Gewohnheit.",
+"by": "Holm Hänsel"
+},
+{
+"type": "cta",
+"kicker": "Speichern & teilen",
+"title": "Plant ihr 2027 Events oder Gewohnheiten?",
+"sub": "Schick das an die Person, die bei euch das Gesundheitsbudget plant.",
+"bg": "dark"
+}
+]
+}
