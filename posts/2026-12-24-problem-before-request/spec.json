@@ -1,0 +1,7 @@
+{"label":"FRAMEWORK","slides":[
+{"type":"hook","bg":"white","title":"Every request arrives as a solution.","sub":"Discovery starts by finding the problem it left out."},
+{"type":"text","bg":"yellow","kicker":"Where it actually broke","title":"Why were the parts coming back?","paras":["At a premium sportscar brand, customers bought parts for their car model. The shop never checked if they fit.","A car selector made fit certain before checkout. Returns fell by 40%. The backlog alone would not have shown that."]},
+{"type":"list","bg":"white","title":"Three questions first","items":["What happened right before the problem showed up?","Where does it break in real data, not in the meeting?","What does solved look like, before anyone picks a solution?"],"punch":"Then the backlog."},
+{"type":"versus","title":"Request vs. problem","before":"We need a new dashboard. Build it this quarter.","after":"Who decides what, with which number, and by when?","punch":"Same meeting. Different product."},
+{"type":"cta","kicker":"THE LESSON","title":"Delivery got fast. Discovery decides if it is worth it.","sub":"In banking, health and energy, the wrong feature shipped fast is still the wrong feature.","sign":"I design products that cannot afford to fail.","cue":"Follow for more"}
+]}
