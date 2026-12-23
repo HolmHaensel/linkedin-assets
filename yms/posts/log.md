@@ -32,3 +32,4 @@ Datum | Cluster | Thema | Format | Layout-Typen | Hook
 2026-12-14 | B2B/BGM | Gewohnheit statt Gesundheitstag, BGM-Planung 2027 | Carousel (7) | hook, split, text, versus, list, quote, cta | Ein Gesundheitstag. Elf Monate Alltag.
 2026-12-19 | High Performer | Heimfahrt zu Weihnachten, 3 Übungen am Sitzplatz im Zug | Carousel (6) | split, text, list, versus, html, cta | Vier Stunden Zug. Der Laptop fährt mit.
 2026-12-21 | High Performer | Erst weglassen, dann vornehmen, Kalender zum Jahreswechsel | Carousel (7) | hook, text, split, versus, list, quote, cta | Neues Jahr. Gleicher Kalender.
+2026-12-23 | Auszeit-Suchende | Zwischen den Jahren muss nichts fertig werden | Einzelbild | quote (Teal) | Zwischen den Jahren muss nichts fertig werden. Auch du nicht.
