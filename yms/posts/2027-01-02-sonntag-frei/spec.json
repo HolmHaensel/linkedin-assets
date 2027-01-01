@@ -1,0 +1,9 @@
+{"label":"SONNTAG","slides":[
+{"type":"split","title":"Sonntag frei. Im Kopf schon Montag.","sub":"Drei kleine Übungen für draußen, bevor die erste Arbeitswoche im Januar nach dir greift.","cue":"Drei Übungen"},
+{"type":"text","bg":"white","kicker":"Du kennst das","title":"Der Tag ist frei. Du nicht.","paras":["Sonntag, 16 Uhr. Der Kaffee wird kalt, die Mails sind offen. Nur mal kurz gucken.","Montag ist erst morgen. Trotzdem sitzt er schon mit am Tisch."]},
+{"type":"list","title":"Zehn Minuten vor der Tür","items":["Stehen bleiben. Gewicht langsam von links nach rechts verlagern. Zehnmal.","Einatmen, Arme seitlich heben. Ausatmen, Arme sinken lassen. Fünfmal.","Langsam gehen. Vier Schritte einatmen, vier Schritte ausatmen. Ganz ohne Druck."],"punch":"Das Handy bleibt drin."},
+{"type":"versus","title":"Zwei Arten, Sonntag zu beenden","left":"Am Laptop","right":"Draußen","before":"Mails sortieren, Termine zählen, die Woche dreimal durchspielen.","after":"Kalte Luft im Gesicht, Kies unter den Schuhen, Licht in den Fenstern.","punch":"Montag kommt sowieso."},
+{"type":"text","bg":"teal","kicker":"Was wäre, wenn","title":"Montag erst am Montag anfängt?","paras":["Du kommst rein. Die Finger sind kalt, der Tee ist heiß. Heute will keiner mehr was von dir.","Die Mails sind morgen noch da. Dieser Sonntag nicht."]},
+{"type":"quote","bg":"dark","text":"Ein freier Tag ist keine Vorbereitung auf Montag.","by":"Holm Hänsel"},
+{"type":"cta","kicker":"Speichern & teilen","title":"Speicher dir das für Sonntag, 16 Uhr.","sub":"Oder schick es jemandem, der sonntags schon die Mails aufmacht."}
+]}

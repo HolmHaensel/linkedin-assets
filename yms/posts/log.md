@@ -36,3 +36,4 @@ Datum | Cluster | Thema | Format | Layout-Typen | Hook
 2026-12-25 | Tough Professionals | Nach dem Nachtdienst, 3 Übungen in der Küche vor dem Schlafen | Carousel (6) | hook, split, list, text, quote, cta | Nachtdienst vorbei. Alle schlafen.
 2026-12-28 | B2B/BGM | Vorbild statt Vorgabe, Pausenkultur beginnt im Kalender der Führung | Carousel (6) | hook, text, versus, list, quote, cta | Mail um 22 Uhr.
 2026-12-30 | High Performer | Jahresrückblick ohne Zahlen, welche Stunde gehörte dir | Einzelbild | html (Dunkel, zweifarbige Headline, Akzentstrich) | Ein Jahr geliefert. Wie viel davon gelebt?
+2027-01-02 | Auszeit-Suchende | Sonntag vor der ersten Arbeitswoche, 3 Übungen vor der Tür | Carousel (7) | split, text, list, versus, text, quote, cta | Sonntag frei. Im Kopf schon Montag.
